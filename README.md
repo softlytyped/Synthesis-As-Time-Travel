@@ -20,7 +20,11 @@ The thesis stops there, leaving the applications of the theory to another occasi
 
 ![The front endpaper of Book Two](book-two-teasers/front-endpaper.jpg)
 
+*The front endpaper.*
+
 ![An interlude spread of Book Two: the zero surface of the partition function for superoptimising a sorting network whose correctness is split between two clocks](book-two-teasers/interlude-spread.jpg)
+
+*An interlude spread.*
 
 ## Errata, and conversation
 
