@@ -26,6 +26,10 @@ The thesis stops there, leaving the applications of the theory to another occasi
 
 *An interlude spread.*
 
+## Licence
+
+The book and the teasers are shared under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) licence: you may share them freely with credit, but you may not sell them or share altered versions.
+
 ## Errata, and conversation
 
 If you spot an erratum, or would simply like to reach out and chat, please open an issue on this repository. I should be very glad to hear from you :)
